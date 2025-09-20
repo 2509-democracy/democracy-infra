@@ -1,0 +1,7 @@
+name: democracy-infra-test
+runtime: dotnet
+description: I wish to deploy a Next.js project to Cloudflare Workers via OpenNext. Using PagesProjects, I require Workers to update whenever the main branch is updated on GitHub. Please write the IaC in C#.
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: https://www.pulumi.com/ai/api/project/71ca00e5-44df-4aac-b8ac-85e9747191b3.zip
